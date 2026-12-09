@@ -1,0 +1,23 @@
+{
+  "model": "glove-wiki-gigaword-50",
+  "vocabulary_size": 400000,
+  "dimensions": 50,
+  "pair_similarity": {
+    "car / automobile": 0.695622,
+    "coffee / cup": 0.355321,
+    "doctor / hospital": 0.672381,
+    "hot / cold": 0.801053
+  },
+  "capital_analogy_top_match": {"word": "rome", "cosine": 0.8465589285},
+  "bank_similarity": {
+    "finance": 0.707780, "loan": 0.675680, "money": 0.636043,
+    "shore": 0.552370, "river": 0.414203, "water": 0.339703
+  },
+  "occupation_woman_minus_man": {
+    "homemaker": 0.175868, "nurse": 0.143632, "teacher": 0.045757,
+    "programmer": -0.046517, "scientist": -0.053432, "engineer": -0.063651
+  },
+  "simlex_999": {
+    "pearson": 0.2922692200, "spearman": 0.2630601153, "oov_percent": 0.1001001001
+  }
+}
